@@ -40,7 +40,7 @@ Returns all addresses needed for the account (e.g. for WalletConnect getAccountA
 | _psbt_                    | ✅        | The PSBT, as a base64 string.                                                                                                               |
 | _broadcast_               | ❌        | Whether the wallet broadcasts the signed transaction.                                                                                       |
 | _options_                 | ❌        | `{ hwAppId?: string; dependencies?: string[] }`. `hwAppId` names the device app that signs; the wallet decides which apps it accepts. |
-| _meta_                    | ❌        | Metadata for the request, as for `transaction.signRaw`.                                                                                     |
+| _meta_                    | ❌        | Metadata for the request, as `{ [key: string]: unknown }`. Which keys are read is up to the wallet.                                         |
 
 | walletHandler used | note                                                                                     |
 | ------------------ | ---------------------------------------------------------------------------------------- |

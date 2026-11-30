@@ -119,7 +119,8 @@ export class BitcoinModule {
    * @param broadcast - send or not the tx to the network
    * @param options - Extra parameters, e.g. `hwAppId` to name the device app that signs.
    * Which apps are accepted is up to the wallet.
-   * @param meta - Metadata for the request, as for `transaction.signRaw`.
+   * @param meta - Metadata for the request, as `{ [key: string]: unknown }`.
+   * Which keys are read is up to the wallet.
    *
    * @returns {Promise<{psbtSigned: string, txHash: string}>} The base64 signed PSBT
    * @throws {@link RpcError} if an error occurred on server side
