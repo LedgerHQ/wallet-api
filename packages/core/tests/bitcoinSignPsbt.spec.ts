@@ -32,4 +32,19 @@ describe("schemaBitcoinSignPsbt", () => {
       schemaBitcoinSignPsbt.params.parse({ ...baseParams, options }),
     ).toThrow();
   });
+
+  it("accepts a meta record", () => {
+    const params = { ...baseParams, meta: { requestGroupId: "topic" } };
+
+    expect(schemaBitcoinSignPsbt.params.parse(params)).toEqual(params);
+  });
+
+  it.each(["topic", ["topic"]])(
+    "rejects a meta that is not a record %o",
+    (meta) => {
+      expect(() =>
+        schemaBitcoinSignPsbt.params.parse({ ...baseParams, meta }),
+      ).toThrow();
+    },
+  );
 });

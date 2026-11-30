@@ -10,6 +10,7 @@ const schemaBitcoinSignPsbtParams = z.object({
   psbt: z.string(),
   broadcast: z.boolean().optional(),
   options: schemaBitcoinSignPsbtOptions.optional(),
+  meta: z.record(z.string(), z.unknown()).optional(),
 });
 
 const schemaBitcoinSignPsbtResults = z.object({

@@ -119,6 +119,7 @@ export class BitcoinModule {
    * @param broadcast - send or not the tx to the network
    * @param options - Extra parameters, e.g. `hwAppId` to name the device app that signs.
    * Which apps are accepted is up to the wallet.
+   * @param meta - Metadata for the request, as for `transaction.signRaw`.
    *
    * @returns {Promise<{psbtSigned: string, txHash: string}>} The base64 signed PSBT
    * @throws {@link RpcError} if an error occurred on server side
@@ -131,12 +132,14 @@ export class BitcoinModule {
     psbt: string,
     broadcast?: boolean,
     options?: BitcoinSignPsbt["params"]["options"],
+    meta?: Record<string, unknown>,
   ): Promise<{ psbtSigned: string; txHash: string | undefined }> {
     const signPsbtResult = await this.client.request("bitcoin.signPsbt", {
       accountId,
       psbt,
       broadcast,
       options,
+      meta,
     });
 
     const { psbtSigned, txHash } =

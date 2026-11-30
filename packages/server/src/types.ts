@@ -153,6 +153,7 @@ export type WalletHandlers = {
     psbt: string;
     broadcast?: boolean;
     options?: BitcoinSignPsbt["params"]["options"];
+    meta?: BitcoinSignPsbt["params"]["meta"];
   }) => Promisable<{ psbtSigned: string; txHash?: string }>;
   "exchange.start": (params: ExchangeStart["params"]) => Promisable<string>;
   "exchange.complete": (params: ExchangeParams) => Promisable<string>;
