@@ -306,6 +306,30 @@ describe("Simulator", () => {
       });
     });
 
+    it("should forward meta to the wallet handler", async () => {
+      // GIVEN
+      const { client, signPsbt, sentParams } = setup();
+      const meta = { requestGroupId: "topic" };
+
+      // WHEN
+      await client.bitcoin.signPsbt(
+        "accountId",
+        "psbt",
+        false,
+        undefined,
+        meta,
+      );
+
+      // THEN
+      expect(sentParams()).toEqual({
+        accountId: "accountId",
+        psbt: "psbt",
+        broadcast: false,
+        meta,
+      });
+      expect(signPsbt).toHaveBeenCalledWith(expect.objectContaining({ meta }));
+    });
+
     it("should not send options when none are given", async () => {
       // GIVEN
       const { client, signPsbt, sentParams } = setup();
