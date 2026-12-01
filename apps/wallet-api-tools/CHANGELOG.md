@@ -1,5 +1,13 @@
 # @ledgerhq/wallet-api-tools
 
+## 0.7.16
+
+### Patch Changes
+
+- Updated dependencies [[`49583b5`](https://github.com/LedgerHQ/wallet-api/commit/49583b58a7c65ffee5e264696d75e5b2d0397ef2)]:
+  - @ledgerhq/wallet-api-core@2.5.0
+  - @ledgerhq/wallet-api-simulator@2.4.4
+
 ## 0.7.15
 
 ### Patch Changes

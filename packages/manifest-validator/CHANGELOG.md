@@ -1,5 +1,12 @@
 # @ledgerhq/wallet-api-manifest-validator
 
+## 0.8.11
+
+### Patch Changes
+
+- Updated dependencies [[`49583b5`](https://github.com/LedgerHQ/wallet-api/commit/49583b58a7c65ffee5e264696d75e5b2d0397ef2)]:
+  - @ledgerhq/wallet-api-core@2.5.0
+
 ## 0.8.10
 
 ### Patch Changes

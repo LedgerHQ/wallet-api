@@ -1,5 +1,12 @@
 # @ledgerhq/wallet-api-client-react
 
+## 1.4.39
+
+### Patch Changes
+
+- Updated dependencies [[`49583b5`](https://github.com/LedgerHQ/wallet-api/commit/49583b58a7c65ffee5e264696d75e5b2d0397ef2)]:
+  - @ledgerhq/wallet-api-client@1.19.0
+
 ## 1.4.38
 
 ### Patch Changes

@@ -1,5 +1,16 @@
 # @ledgerhq/wallet-api-client
 
+## 1.19.0
+
+### Minor Changes
+
+- [#663](https://github.com/LedgerHQ/wallet-api/pull/663) [`49583b5`](https://github.com/LedgerHQ/wallet-api/commit/49583b58a7c65ffee5e264696d75e5b2d0397ef2) Thanks [@henri-ly](https://github.com/henri-ly)! - Accept an optional `meta` on `bitcoin.signPsbt`, as on `transaction.signRaw`. The server forwards it to the wallet handler, and the client takes it as a trailing parameter after `options`. A live app can then tag a PSBT request, e.g. with the `requestGroupId` that `custom.signature.cancel` uses. Requests without `meta` are unchanged. A host must upgrade core and server together: a server built against an older core strips `meta` silently.
+
+### Patch Changes
+
+- Updated dependencies [[`49583b5`](https://github.com/LedgerHQ/wallet-api/commit/49583b58a7c65ffee5e264696d75e5b2d0397ef2)]:
+  - @ledgerhq/wallet-api-core@2.5.0
+
 ## 1.18.0
 
 ### Minor Changes
