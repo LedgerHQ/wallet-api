@@ -1,5 +1,14 @@
 # @ledgerhq/client-nextjs
 
+## 0.1.62
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @ledgerhq/wallet-api-client@1.19.1
+  - @ledgerhq/wallet-api-simulator@2.4.5
+  - @ledgerhq/wallet-api-client-react@1.4.40
+
 ## 0.1.61
 
 ### Patch Changes
