@@ -1,5 +1,11 @@
 # @ledgerhq/wallet-api-core
 
+## 2.6.0
+
+### Minor Changes
+
+- [#667](https://github.com/LedgerHQ/wallet-api/pull/667) [`e77e422`](https://github.com/LedgerHQ/wallet-api/commit/e77e4224b58038220b2f0f9ba25ffa906c266a69) Thanks [@Justkant](https://github.com/Justkant)! - Accept an optional `options.path` on `message.sign`: the full derivation path of the address to sign with, for example `m/84'/0'/0'/0/5`. It lets a dapp ask for a signature from an address of the account other than the current receive address, using a path it got from `bitcoin.getAddresses`. Wallets must reject a path that does not belong to `accountId`. On single-address accounts such as EVM, only the account's own path is valid. Requests without `path` are unchanged. A host must upgrade core and server together: a server built against an older core strips `path` silently.
+
 ## 2.5.0
 
 ### Minor Changes
