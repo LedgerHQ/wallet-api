@@ -1,0 +1,11 @@
+**/node_modules
+**/dist
+**/lib
+**/lib-es
+**/.next
+**/.turbo
+.git
+.github
+.husky
+.vscode
+**/.env*
