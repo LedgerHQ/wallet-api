@@ -36,6 +36,6 @@
     "@ledgerhq/wallet-api-client": "workspace:*",
     "@ledgerhq/wallet-api-core": "workspace:*",
     "@ledgerhq/wallet-api-server": "workspace:*",
-    "ws": "^8.21.0"
+    "ws": "^8.23.0"
   }
 }
