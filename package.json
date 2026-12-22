@@ -19,7 +19,8 @@
     "test": "turbo run test",
     "format:check": "turbo run format:check",
     "format:fix": "turbo run format:fix",
-    "prepare": "husky"
+    "prepare": "husky && node scripts/env-report.cjs",
+    "preinstall": "node scripts/env-report.cjs"
   },
   "lint-staged": {
     "*.ts": [
