@@ -47,7 +47,7 @@ To get started, head over to the [specifications](/spec/README.md) part of the d
 
 # How does it works
 
-The Wallet API defines an interface for applications and wallets to interact within the Ledger ecosystem, allowing cross compatibilitiy between applications and wallets, in a currency agnostic way.
+The Wallet API defines an interface for applications and wallets to interact within the Ledger ecosystem, allowing cross compatibility between applications and wallets, in a currency agnostic way.
 
 ```mermaid
   flowchart LR;
