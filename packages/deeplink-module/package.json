@@ -1,0 +1,63 @@
+{
+  "name": "@ledgerhq/wallet-api-deeplink-module",
+  "version": "0.11.0",
+  "description": "Wallet-API Deeplink Module for Ledger Live",
+  "keywords": [
+    "Ledger"
+  ],
+  "repository": "git@github.com:LedgerHQ/wallet-api.git",
+  "bugs": {
+    "url": "https://github.com/LedgerHQ/wallet-api/issues"
+  },
+  "homepage": "https://github.com/LedgerHQ/wallet-api/tree/main/packages/deeplink-module",
+  "license": "Apache-2.0",
+  "main": "lib/index.js",
+  "module": "lib-es/index.js",
+  "types": "lib/index.d.ts",
+  "files": [
+    "/lib",
+    "/lib-es"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": {
+      "import": "./lib-es/index.js",
+      "require": "./lib/index.js",
+      "default": "./lib/index.js"
+    },
+    "./lib-es/*": "./lib-es/*.js",
+    "./lib/*": "./lib/*.js",
+    "./*": {
+      "import": "./lib-es/*.js",
+      "require": "./lib/*.js",
+      "default": "./lib/*.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "format:check": "prettier --check \"src\" \"tests\"",
+    "format:fix": "prettier --write \"src\" \"tests\"",
+    "lint": "eslint --cache \"src\" \"tests\"",
+    "lint:fix": "eslint --cache --fix \"src\" \"tests\"",
+    "dev": "tsc -p prod.tsconfig.json --watch",
+    "build": "rm -rf lib/* lib-es/* && tsc -p prod.tsconfig.json && tsc -p prod-esm.tsconfig.json && node scripts/createModulePackage.mjs",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@ledgerhq/wallet-api-client": "workspace:*",
+    "@ledgerhq/wallet-api-core": "workspace:*"
+  },
+  "devDependencies": {
+    "@ledgerhq/jest-shared-config": "workspace:*",
+    "@types/jest": "30.0.0",
+    "@types/node": "25.9.2",
+    "eslint": "10.4.1",
+    "jest": "30.4.2",
+    "prettier": "3.8.3",
+    "ts-jest": "29.4.11",
+    "ts-node": "10.9.2",
+    "typescript": "6.0.3"
+  }
+}
